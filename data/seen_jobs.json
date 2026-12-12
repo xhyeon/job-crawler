@@ -3,7 +3,7 @@
     "version": 3,
     "platforms": {
       "링커리어": {
-        "last_run_at": "2026-12-12 03:55:56",
+        "last_run_at": "2026-12-13 02:33:20",
         "last_run_mode": "incremental",
         "categories": {
           "마케팅": {
@@ -58,8 +58,8 @@
       }
     },
     "initialized_at": "2026-07-15 18:04:25",
-    "last_run_at": "2026-12-12 03:55:56",
-    "last_run_date": "2026-12-12",
+    "last_run_at": "2026-12-13 02:33:20",
+    "last_run_date": "2026-12-13",
     "last_run_mode": "incremental"
   },
   "486b771ac5b8622e": {
@@ -186049,5 +186049,25 @@
     "first_seen_date": "2026-12-12",
     "baseline_seen_at": "",
     "last_seen_at": "2026-12-12 03:55:56"
+  },
+  "02a14e7902591a51": {
+    "title": "Data Ops Manager",
+    "company": "회사명 확인 필요",
+    "platform": "링커리어",
+    "category": "개발",
+    "deadline": "상세 확인 필요",
+    "link": "https://linkareer.com/activity/370883",
+    "detail_url": "https://linkareer.com/activity/370883",
+    "apply_url": "",
+    "start_date": "",
+    "job_type": "",
+    "raw_category": "데이터분석",
+    "description_type": "",
+    "description_text": "",
+    "first_seen_at": "2026-12-13 02:33:20",
+    "is_baseline": false,
+    "first_seen_date": "2026-12-13",
+    "baseline_seen_at": "",
+    "last_seen_at": "2026-12-13 02:33:20"
   }
 }
