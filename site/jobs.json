@@ -13,7 +13,7 @@
     "raw_category": "마케팅/광고",
     "description_type": "image",
     "description_text": "",
-    "is_new": true,
+    "is_new": false,
     "first_seen_at": "2026-12-19 17:48:21",
     "fingerprint": "50b135bae7384c21"
   },
@@ -4156,23 +4156,5 @@
     "is_new": false,
     "first_seen_at": "2026-12-14 01:51:04",
     "fingerprint": "b8d391b482db974f"
-  },
-  {
-    "title": "Data Ops Manager",
-    "company": "회사명 확인 필요",
-    "platform": "링커리어",
-    "category": "개발",
-    "deadline": "상세 확인 필요",
-    "link": "https://linkareer.com/activity/370883",
-    "detail_url": "https://linkareer.com/activity/370883",
-    "apply_url": "",
-    "start_date": "",
-    "job_type": "",
-    "raw_category": "데이터분석",
-    "description_type": "",
-    "description_text": "",
-    "is_new": false,
-    "first_seen_at": "2026-12-13 02:33:20",
-    "fingerprint": "02a14e7902591a51"
   }
 ]
