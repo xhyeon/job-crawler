@@ -1,5 +1,5 @@
 ﻿platform,category,is_new,company,title,start_date,deadline,job_type,raw_category,description_type,description_text,link,detail_url,apply_url,first_seen_at,fingerprint
-링커리어,개발,True,(주)지구자동화,자동화 설비 개발·조립·셋팅 엔지니어 모집 (신입·경력),,2026.12.26 ~ 2027.01.25,"신입, 경력직",생산/제조,text,"자동화 설비 개발·조립·셋팅 엔지니어 모집 (신입·경력)
+링커리어,개발,False,(주)지구자동화,자동화 설비 개발·조립·셋팅 엔지니어 모집 (신입·경력),,2026.12.26 ~ 2027.01.25,"신입, 경력직",생산/제조,text,"자동화 설비 개발·조립·셋팅 엔지니어 모집 (신입·경력)
 에어백과 안전벨트를 만드는 자동화 설비를 조립하고, 로봇·센서·비전을 셋팅해 실제로 움직이게 합니다. 사내 시운전을 거쳐 고객사 공장에 설치하고 양산까지 확인합니다.
 하는 일
 · 로봇·실린더·센서가 들어가는 유닛과 지그 조립, 에어 배관
