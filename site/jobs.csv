@@ -1,11 +1,11 @@
 ﻿platform,category,is_new,company,title,start_date,deadline,job_type,raw_category,description_type,description_text,link,detail_url,apply_url,first_seen_at,fingerprint
-링커리어,마케팅,True,회사명 확인 필요,Growth Manager (체험형 인턴),,상세 확인 필요,,마케팅기획/전략,,,https://linkareer.com/activity/374915,https://linkareer.com/activity/374915,,2027-01-01 19:36:19,5d90e7af2870c081
-링커리어,기획,True,AK아이에스,[AK아이에스] 교육 담당 모집(신입/경력),,상세 확인 필요,,경영기획/전략,,,https://linkareer.com/activity/374922,https://linkareer.com/activity/374922,,2027-01-01 19:36:19,547127468d679767
-링커리어,기획,True,CJ메조미디어,[CJ메조미디어] 27년 신입사원 수시채용,,상세 확인 필요,,"서비스기획/운영, 총무/법무/비서 외 5",,,https://linkareer.com/activity/374917,https://linkareer.com/activity/374917,,2027-01-01 19:36:19,14d61e336ebfebda
-링커리어,기획,True,세종학당재단,[세종학당재단] 2027년 상반기 직원 채용 공고,,상세 확인 필요,,"사업기획/신규사업, 사무/문서관리 외 3",,,https://linkareer.com/activity/374933,https://linkareer.com/activity/374933,,2027-01-01 19:36:19,068e6a279d326b11
-링커리어,인사,True,금성백조주택,[금성백조주택] 2027년 신입사원 공개채용,,상세 확인 필요,,"경영기획/전략, 인사/채용/노무 외 9",,,https://linkareer.com/activity/374925,https://linkareer.com/activity/374925,,2027-01-01 19:36:19,7ecc3ec5c1d707e8
-링커리어,인사,True,대구신용보증재단,[대구신용보증재단] 2027년 일반직원(5급 신입직원) 채용 공고,,상세 확인 필요,,"경영기획/전략, 인사/채용/노무 외 4",,,https://linkareer.com/activity/374934,https://linkareer.com/activity/374934,,2027-01-01 19:36:19,ffd3d7676122a009
-링커리어,인사,True,한국장애인고용공단,[한국장애인고용공단] 인천지사 기간제 및 대체근로자(체험형 청년인턴) 채용 공고,,2026.12.30 ~ 2027.01.06,체험형 인턴,"기획/경영, 교육",text_image,"[한국장애인고용공단] 인천지사 기간제 및 대체근로자(체험형 청년인턴) 채용 공고
+링커리어,마케팅,False,회사명 확인 필요,Growth Manager (체험형 인턴),,상세 확인 필요,,마케팅기획/전략,,,https://linkareer.com/activity/374915,https://linkareer.com/activity/374915,,2027-01-01 19:36:19,5d90e7af2870c081
+링커리어,기획,False,AK아이에스,[AK아이에스] 교육 담당 모집(신입/경력),,상세 확인 필요,,경영기획/전략,,,https://linkareer.com/activity/374922,https://linkareer.com/activity/374922,,2027-01-01 19:36:19,547127468d679767
+링커리어,기획,False,CJ메조미디어,[CJ메조미디어] 27년 신입사원 수시채용,,상세 확인 필요,,"서비스기획/운영, 총무/법무/비서 외 5",,,https://linkareer.com/activity/374917,https://linkareer.com/activity/374917,,2027-01-01 19:36:19,14d61e336ebfebda
+링커리어,기획,False,세종학당재단,[세종학당재단] 2027년 상반기 직원 채용 공고,,상세 확인 필요,,"사업기획/신규사업, 사무/문서관리 외 3",,,https://linkareer.com/activity/374933,https://linkareer.com/activity/374933,,2027-01-01 19:36:19,068e6a279d326b11
+링커리어,인사,False,금성백조주택,[금성백조주택] 2027년 신입사원 공개채용,,상세 확인 필요,,"경영기획/전략, 인사/채용/노무 외 9",,,https://linkareer.com/activity/374925,https://linkareer.com/activity/374925,,2027-01-01 19:36:19,7ecc3ec5c1d707e8
+링커리어,인사,False,대구신용보증재단,[대구신용보증재단] 2027년 일반직원(5급 신입직원) 채용 공고,,상세 확인 필요,,"경영기획/전략, 인사/채용/노무 외 4",,,https://linkareer.com/activity/374934,https://linkareer.com/activity/374934,,2027-01-01 19:36:19,ffd3d7676122a009
+링커리어,인사,False,한국장애인고용공단,[한국장애인고용공단] 인천지사 기간제 및 대체근로자(체험형 청년인턴) 채용 공고,,2026.12.30 ~ 2027.01.06,체험형 인턴,"기획/경영, 교육",text_image,"[한국장애인고용공단] 인천지사 기간제 및 대체근로자(체험형 청년인턴) 채용 공고
 [모집분야]
 가. 재직자훈련 및 양성훈련 운영 기간제 근로자(체험형 청년인턴) 1명
 나. 일반직A 대체 근로자(체험형 청년인턴) 1명
@@ -15,7 +15,7 @@
 [접수기간]
 12월 30일 ~ 01월 06일
 [채용공고]",https://linkareer.com/activity/374930,https://linkareer.com/activity/374930,,2027-01-01 19:36:19,ecad4de2a5e1b391
-링커리어,영업,True,지멘스,[지멘스] [Smart infrastructure] Electrical Products sales support intern,,2026.12.31 ~ 채용 시 마감,체험형 인턴,영업/CS,text_image,"[지멘스] [Smart infrastructure] Electrical Products sales support intern
+링커리어,영업,False,지멘스,[지멘스] [Smart infrastructure] Electrical Products sales support intern,,2026.12.31 ~ 채용 시 마감,체험형 인턴,영업/CS,text_image,"[지멘스] [Smart infrastructure] Electrical Products sales support intern
 [담당업무]
 Using your expertise, you will be responsible for:
 - Follow up with clients on the telephone for administrative purposes.
@@ -25,7 +25,7 @@ Using your expertise, you will be responsible for:
 [접수기간]
 12월 31일 ~ 채용시 마감
 [채용공고]",https://linkareer.com/activity/374918,https://linkareer.com/activity/374918,,2027-01-01 19:36:19,201c5b6ce0fdc375
-링커리어,개발,True,태웅로직스,[태웅로직스] AX전략팀 신입/경력 채용,,2026.12.31 ~ 2027.01.10,신입,IT/개발,text_image,"[태웅로직스] AX전략팀 신입/경력 채용
+링커리어,개발,False,태웅로직스,[태웅로직스] AX전략팀 신입/경력 채용,,2026.12.31 ~ 2027.01.10,신입,IT/개발,text_image,"[태웅로직스] AX전략팀 신입/경력 채용
 [담당업무]
 AX기획 및 업무 개선
 -현업 요구사항 분석 및 AI·자동화 적용 과제 발굴
@@ -5021,43 +5021,3 @@ Recruiting Partner (채용담당자)
 • 갖고 계신 경력 및 경험에 대한 이야기를 바탕으로, 함께 몰입하여 일할 수 있도록 서로의 컬쳐핏을 맞춰보는 자리예요.
 • 약 1시간~1시간 30분이 소요돼요.
 [채용공고]",https://linkareer.com/activity/373777,https://linkareer.com/activity/373777,,2026-12-28 20:00:45,909c009525112578
-링커리어,개발,False,(주)지구자동화,자동화 설비 개발·조립·셋팅 엔지니어 모집 (신입·경력),,2026.12.26 ~ 2027.01.25,"신입, 경력직",생산/제조,text,"자동화 설비 개발·조립·셋팅 엔지니어 모집 (신입·경력)
-에어백과 안전벨트를 만드는 자동화 설비를 조립하고, 로봇·센서·비전을 셋팅해 실제로 움직이게 합니다. 사내 시운전을 거쳐 고객사 공장에 설치하고 양산까지 확인합니다.
-하는 일
-· 로봇·실린더·센서가 들어가는 유닛과 지그 조립, 에어 배관
-· 로봇·비전·센서·너트런너 셋팅
-· 사내 시운전과 반복 시험 (사이클 타임, 정밀도 확인)
-· 고객사 공장 설치, 현장 시운전과 A/S 대응
-입사 후 3개월, 선임이 1:1로 지도합니다
-· 1개월: 공구·측정기·체결 토크, 볼트·센서 규격 확인, 공압·센서 기초
-· 2개월: 유닛 조립을 혼자 해 보고 조장이 검수, 시운전 과정 익히기
-· 3개월: 설비 조립 구간 담당, 1차 셋팅 보조, 반복 시험 기록
-· 경력자는 설비 셋팅과 시운전을 맡고, 로봇 티칭·비전 교육에 참여합니다
-자격
-· 신입 또는 경력 (연차 무관)
-· 학력·전공 무관
-우대
-· 자동화 설비 조립·셋팅 경험
-· 로봇·비전·센서를 다뤄 본 경험
-· 2D 도면을 볼 수 있는 분
-· 공업고·특성화고 졸업, 기계·자동차 계열 전공
-· 인근 거주, 운전 가능
-대우
-· 연봉은 면접 후 결정합니다
-· 연봉은 주 46시간 근무 기준이며, 넘는 시간은 수당을 따로 지급합니다
-· 연차에 여름휴가 3일 포함
-· 아침·점심·저녁 식사와 간식 제공
-· 성과급, 장기근속수당, 휴일근로수당, 퇴직연금, 4대 보험, 건강검진
-· 휴게실·수면실, 주차장
-근무 조건
-· 정규직 (수습 3개월)
-· 주 5일 (월~금) 09:00~18:00
-· 경기 화성시 만세구 팔탄면 하저자안로 169-44
-지구자동화는
-· 2018년에 설립했고, 28명이 설계, 개발, 제어, 조달, 가공을 한 회사에서 합니다
-· 에어백·안전벨트 조립 라인과 검사 장비를 국내 공장과 멕시코 현지에 구축했습니다
-· 거래처: 우신세이프티시스템, 오토리브, 조이슨세이프티시스템, 현대모비스 연구소 등
-· 본사 780평과 2공장 500평, MCT 3대와 CNC 선반 보유
-· ISO 9001 인증, 차량용 시트벨트 검사 장치 특허 등록 (제10-3041113호)
-전형
-· 서류 > 면접 > 최종 합격",https://linkareer.com/activity/373686,https://linkareer.com/activity/373686,,2026-12-26 18:15:35,fc680342c4db0f3d
